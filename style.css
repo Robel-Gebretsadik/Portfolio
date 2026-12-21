@@ -221,6 +221,9 @@ h3{font-size:1.05rem;font-weight:600}
 
 .work-links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:18px}
 .work-links .link{margin-top:0}
+.gh-link{display:inline-flex;align-items:center;gap:6px}
+.gh-icon{display:block;opacity:.85;transition:opacity .2s}
+.gh-link:hover .gh-icon{opacity:1}
 
 /* ---------- Clickable project images ---------- */
 .work-img-link{display:block;border-radius:20px;overflow:hidden;flex-shrink:0}
